@@ -1,0 +1,1 @@
+print("Line 1: Learning Python\nLine 2: Building basics\nLine 3: Step by step")
